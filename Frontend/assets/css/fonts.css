@@ -1,0 +1,11 @@
+/* import Poppins font */
+@font-face {
+    font-family: Poppins;
+    src: url(../fonts/Poppins/Poppins-Regular.ttf);
+}
+
+/* import Rubik Font */
+@font-face {
+    font-family: Rubik;
+    src: url(../fonts/Rubik/static/Rubik-Regular.ttf);
+}
